@@ -1,9 +1,11 @@
 # Vishnu Gowda M N
 
-**Executive Assistant · Project Coordination · Business Operations**  
-Bengaluru, India · English, Kannada and Hindi
+**Executive Assistant | Project Coordination | Business Operations**  
+Bengaluru, Karnataka, India · English, Kannada and Hindi
 
-I coordinate work across design teams, prepare management reports and follow up on decisions. I also design tools that help teams answer three everyday questions. What is pending? Who owns it? What needs a decision?
+I support design leaders by coordinating work across architecture, engineering and site teams. I turn meeting decisions into action plans, track deliverables and prepare reports that show where management input is needed.
+
+I also build tools for the work I coordinate. My focus is on making it easier to trace a decision, find the latest document and follow an outstanding request through to completion.
 
 ## Featured project · Design Operations Platform
 
@@ -26,6 +28,6 @@ One detail I care about is the difference between **approved** and **complete**.
 
 [Explore a sample workflow](https://github.com/Vishnusanju/Vishnusanju/tree/main/drawing-desk) using fictional drawings. Record a new dispatch and see the pending count change while the earlier revision stays in the history. This standalone example illustrates one part of the larger application.
 
-## Professional interests
+## Career interests
 
-I welcome opportunities in executive support, project coordination, PMO support and business operations, especially where I can improve reporting and simplify recurring administrative work. I also enjoy learning Python and experimenting with Arduino.
+I’m open to Executive Assistant, Project Coordinator, PMO Support and Business Operations roles where I can combine stakeholder coordination with reporting and process improvement.
