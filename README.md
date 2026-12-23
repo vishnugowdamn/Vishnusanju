@@ -1,24 +1,31 @@
 # Vishnu Gowda M N
 
-**Executive Assistant · Project Coordination · Design Operations**  
+**Executive Assistant · Project Coordination · Business Operations**  
 Bengaluru, India · English, Kannada and Hindi
 
-I help design teams track drawing revisions, coordinate follow-ups and turn project records into clear updates for leadership. I’m interested in roles that combine executive support, project coordination and process improvement.
+I coordinate work across design teams, prepare management reports and follow up on decisions. I also design tools that help teams answer three everyday questions. What is pending? Who owns it? What needs a decision?
 
-## Drawing Desk
+## Featured project · Design Operations Platform
 
-**Which drawings still need to go to site?**
+I brought project delivery, employee administration, purchasing and management reporting into one web application. My role covered workflow design, requirements, reporting and AI-assisted development.
 
-A drawing can have a dispatch record and still need attention. If the site team received R1 and the current drawing is R2, the coordinator needs to see that gap without losing the earlier dispatch.
+[Read the full application case study](https://github.com/Vishnusanju/Vishnusanju/blob/main/design-operations/README.md)
 
-I designed a workflow that separates the current drawing register from the dispatch history. This AI-assisted personal prototype uses fictional records to demonstrate the check.
+| Area | What I worked on |
+| --- | --- |
+| Project delivery | Multidisciplinary teams, project profiles, milestones, task ownership, meeting actions and deadlines |
+| Design coordination | Drawing schedules, revision control, transmittals, site issue tracking, document versions and statutory approvals |
+| People and resources | Employee profiles, attendance, leave, hardware custody, software renewals, stock and facility requests |
+| Purchasing and expenses | Vendors, quotations, purchase requests, approval workflows, purchase orders and reimbursement checks |
+| Executive reporting | Dashboards, daily briefings, reminders, Excel and PDF reports, and presentation slides |
+| Data management | Bulk imports, duplicate reviews, role-based access, activity history and record recovery |
 
-[Explore Drawing Desk](https://github.com/Vishnusanju/Vishnusanju/tree/main/drawing-desk) · [View the source](https://github.com/Vishnusanju/Vishnusanju/blob/main/drawing-desk/index.html)
+One detail I care about is the difference between **approved** and **complete**. A manager can approve a reimbursement today while the payment is still outstanding. The application keeps both steps visible so the coordinator knows what to follow up on.
 
-## How I work
+### Interactive example · Drawing Desk
 
-- **Executive support** — prepare status reports, track decisions and follow up on open actions.
-- **Project coordination** — reconcile revisions, maintain transmittal records and coordinate across disciplines.
-- **Operations** — organise Excel trackers and dashboards around the decisions a team needs to make.
+[Explore a sample workflow](https://github.com/Vishnusanju/Vishnusanju/tree/main/drawing-desk) using fictional drawings. Record a new dispatch and see the pending count change while the earlier revision stays in the history. This standalone example illustrates one part of the larger application.
 
-I also enjoy learning Python and experimenting with Arduino. I welcome conversations about project coordination, executive support and operations opportunities.
+## Professional interests
+
+I welcome opportunities in executive support, project coordination, PMO support and business operations, especially where I can improve reporting and simplify recurring administrative work. I also enjoy learning Python and experimenting with Arduino.
