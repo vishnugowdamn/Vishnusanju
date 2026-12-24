@@ -11,7 +11,7 @@ I also build tools for the work I coordinate. My focus is on making it easier to
 
 I brought project delivery, employee administration, purchasing and management reporting into one web application. My role covered workflow design, requirements, reporting and AI-assisted development.
 
-[Read the full application case study](https://github.com/Vishnusanju/Vishnusanju/blob/main/design-operations/README.md)
+[Read the full application case study](design-operations/README.md)
 
 | Area | What I worked on |
 | --- | --- |
@@ -26,7 +26,7 @@ One detail I care about is the difference between **approved** and **complete**.
 
 ### Interactive example · Drawing Desk
 
-[Explore a sample workflow](https://github.com/Vishnusanju/Vishnusanju/tree/main/drawing-desk) using fictional drawings. Record a new dispatch and see the pending count change while the earlier revision stays in the history. This standalone example illustrates one part of the larger application.
+[Explore a sample workflow](drawing-desk/README.md) using fictional drawings. Record a new dispatch and see the pending count change while the earlier revision stays in the history. This standalone example illustrates one part of the larger application.
 
 ## Career interests
 
