@@ -54,4 +54,4 @@ The application uses JavaScript, a responsive web interface, server-side permiss
 
 [Try the Drawing Desk example](../drawing-desk/README.md) to explore one workflow with fictional data. Download the HTML file and open it locally. The full application, operational data and deployment configuration remain private.
 
-[Return to my profile](https://github.com/Vishnusanju)
+[Return to my profile](https://github.com/vishnugowdamn)
